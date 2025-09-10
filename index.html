@@ -1,0 +1,119 @@
+<?php
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نادي القصة السوداني</title>
+    <link rel="stylesheet" href="/Css/all.min.css">
+    <link rel="stylesheet" href="/Css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">
+        <img src="images/logo.jpg" alt="صورة تمثل الأدب السوداني"style = max-width:50px;maxheight:50px;border-radius:50%; >
+        <div>نادي القصة السوداني</div>
+        <i class="fas fa-bars toogle-menu  list icon"></i>
+        <i class="bi bi-x icon x">x</i>
+        <nav>
+            
+            <ul>
+                <li><a href="#">الرئيسية</a></li>
+                <li><a href="#stories">أحدث القصص</a></li>
+                <li><a href="#events">الفعاليات</a></li>
+                <li><a href="#join">انضم إلى النادي</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+                <li><a href="#about">من نحن</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <div class="hero-overlay">
+            <div class="hero-img"><img src="/images/hero.png" alt=""></div>
+            <div class="hero-content">
+            <h1>نادي القصة السوداني</h1>
+            <p>منصة تجمع المبدعين في عالم الحكاية</p>
+            <a href="#stories" class="hero-btn">ابدأ القراءة</a>
+            </div>
+        </div>
+    </div>
+
+
+    <section id="about" class="about">
+        <h2>من نحن</h2>
+        <p>
+            نادي القصة السوداني هو مبادرة ثقافية تهدف إلى إحياء فن القصة القصيرة في السودان، ودعم الكُتاب الشباب وتمكينهم من نشر أعمالهم.
+            نسعى لخلق مجتمع أدبي يتبادل فيه الأعضاء الخبرات ويستفيدون من ورش العمل والفعاليات المتنوعة.
+        </p>
+    </section>
+
+    <section id="stories" class="stories">
+        <h2>أحدث القصص</h2>
+        <div class="story-grid">
+            <div class="story">
+                <img src="images/story1.jpg" alt="صورة قصة" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px 8px 0 0;">
+                <h3>عنوان القصة الأولى</h3>
+                <p>نبذة قصيرة عن القصة...</p>
+                <a href="#">اقرأ المزيد</a>
+            </div>
+            <div class="story">
+                <img src="images/story2.jpg" alt="صورة قصة" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px 8px 0 0;">
+                <h3>عنوان القصة الثانية</h3>
+                <p>نبذة قصيرة عن القصة...</p>
+                <a href="#">اقرأ المزيد</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="events" class="events">
+        <h2>أخبار وفعاليات</h2>
+        <div class="event">
+            <img src="images/event1.jpg" alt="ندوة أدبية">
+            <h3>ندوة أدبية</h3>
+            <p>ندوة أدبية تتناول فن كتابة القصة القصيرة في السودان.</p>
+        </div>
+    </section>
+
+    <section id="join" class="join">
+        <h2>انضم إلى النادي</h2>
+        <form action="join.php" method="POST">
+            <input type="text" name="name" placeholder="الاسم الكامل" required>
+            <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+            <textarea name="bio" placeholder="نبذة عنك"></textarea>
+            <button type="submit">انضم الآن</button>
+        </form>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>تواصل معنا</h2>
+        <form action="contact.php" method="POST">
+            <input type="text" name="name" placeholder="الاسم" required>
+            <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+            <textarea name="message" placeholder="رسالتك" required></textarea>
+            <button type="submit">أرسل</button>
+        </form>
+    </section>
+
+    <footer>
+        <section class="social-media">
+            <h3>تابعنا على</h3>
+            <div class="social-icons">
+            <a href="https://www.facebook.com/Sudaneses.storyclub" target="_blank" class="facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://x.com/sscstory7" target="_blank" class="twitter"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com/sscstory7" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+            <a href="mailto:info@example.com" class="email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </section>
+        <p class="footer-copy">&copy; 2025 نادي القصة السوداني. جميع الحقوق محفوظة.</p>
+    </footer>
+
+
+    <script src="/scrip.js"></script>
+</body>
+</html>
